@@ -22,9 +22,9 @@ doi = '10.1145/3828523.3857085'
 publisher = "Proceedings of ACM SIGOPS ATC '26"
 ccf = "A"
 publish = "conference"
-preprint = "https://arxiv.org/abs/2605.22092"
+web = 'https://dl.acm.org/doi/10.1145/3828523.3857085'
 pdf = '/papers/Astragalus/main.pdf'
-slide = ''
+slide = '/papers/Astragalus/Astragalus-v1.3_compressed.pdf'
 video = ''
 top = true
 [[paper.author]]
