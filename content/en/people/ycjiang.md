@@ -22,7 +22,7 @@ research_label = ["Verification"]
     content = "I am an undergraduate student at Xi'an Jiaotong University's NetVerify Lab, where I conduct research under the guidance of Prof. Peng Zhang."
 
 [[introduction]]
-    content = "My research topics of interest is network verification. Currently, I am working on multi-convergence detection for network configurations based on symbolic simulation."
+    content = "My research topics of interest is network verification. Currently, I am working on symbolic simulation of network configurations."
 
 [[research]]
     interest = 'Network Verification'
