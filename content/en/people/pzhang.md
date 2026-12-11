@@ -69,7 +69,7 @@ google_scholar = 'AdvgGYgAAAAJ'
     conference = ["ACM SIGCOMM (2027, 2026)", "USENIX NSDI (2026, 2025)", "IEEE INFOCOM (2027, 2026, 2025, 2024, 2023, 2022, 2021)", "IEEE ICNP (2024)"]
 [[service]]
     commission = "Organization Committee"
-    conference = ["[IEEE/ACM IWQoS (PC Chair 2027)](https://iwqos2027.ieee-iwqos.org/committees)", "APNet (Poster co-Chair 2026, Sponsor co-Chair 2025)", "ACM SIGCOMM FMANO Workshop (PC co-Chair 2026, PC co-Chair 2025)"]
+    conference = ["IEEE/ACM IWQoS ([PC co-Chair](https://iwqos2027.ieee-iwqos.org/committees) 2027)", "APNet (Poster co-Chair 2026, Sponsor co-Chair 2025)", "ACM SIGCOMM FMANO Workshop (PC co-Chair 2026, PC co-Chair 2025)"]
 [[service]]
     commission = "Editorial Board"
     conference = ["IEEE Journal on Selected Areas in Communications, Series on Network Softwarization & Enabler"]
